@@ -3,55 +3,87 @@
     
     <head>
         <title>Kalendarz adwentowy Strumienia</title>
+        <link rel="icon" type="image/x-icon" href="christmas-tree.png">
     </head>
     <body>
-        <h1 style = "color:rgb(60, 60, 149);"> <i></i> Kalendarz adwentowy</i></h1>
-        <h1 style = "color:rgb(60, 60, 149);">1001 WDH-ek "Strumień:</h1>
-        <h1 style = "color:rgb(60, 60, 149);">im. Bronisławy Zaborowskiej</h1>
-        <h4 style = "color:rgb(130, 127, 127);"> Wybierz dzień</h4>
-        <button class="button" onclick="alert('Zrób zimową playlistę (jeśli nie masz serwisów streamingowych to możesz nawet na kartce papieru)')">1</button>
-        <button class="button" onclick="alert('Stwórz ilustrację do dzisiejszej Ewangelii')">2</button>
-        <button class="button" onclick="alert('Zaplanuj pójście na łyżwy')">3</button>
-        <button class="button" onclick="alert('Zrób wyjątkową fryzurę (sobie albo komuś)')">4</button>
-        <button class="button" onclick="alert('Umyj okna, żeby wpuścić do domu więcej światła')">5</button>
-        <button class="button" onclick="alert('Zrób gorącą czekoladę')">6</button> 
-        <button class="button" onclick="alert('Sporządź z pamięci mapę swojej okolicy')">7</button>
-        <button class="button" onclick="alert('Zadzwoń do dziadków!')">8</button>
-        <button class="button" onclick="alert('Wylosuj cytat z Biblii i dowiedz się, jak brzmi w języku, którego się uczysz (albo najpierw sama spróbuj przetłumaczyć!)')">9</button>
-        <button class="button" onclick="alert('Stwórz drobną ozdobę choinkową')">10</button>
-        <button class="button" onclick="alert('Przyczep karteczkę z motywującą wiadomością gdzieś, gdzie często będziesz ją widziała')">11</button>
-        <button class="button" onclick="alert('Przeczytaj parę stron książki, która od zawsze stoi na półce, ale której nigdy nie czytałaś')">12</button>
-        <button class="button" onclick="alert('Sporządź świąteczną herbatę i zapisz składniki')">13</button>
-        <button class="button" onclick="alert('Przejrzyj z kimś z rodziny wspólny album zdjęciowy')">14</button>
-        <button class="button" onclick="alert('Namaluj/narysuj zimowy pejzaż (nie musi być idealny)')">15</button>
-        <button class="button" onclick="alert('Pójdź gdzieś drogą, którą nigdy jeszcze nie szłaś')">16</button>
-        <button class="button" onclick="alert('Naucz się rodzinnego przepisu')">17</button>
-        <button class="button" onclick="alert('Obejrzyj z kimś bliskim świąteczny film')">18</button>
-        <button class="button" onclick="alert('Zrób rozciąganie')">19</button>
-        <button class="button" onclick="alert('Zagraj w planszówkę!')">20</button>
-        <button class="button" onclick="alert('Wysusz pomarańcze na choinkę')">21</button>
-        <button class="button" onclick="alert('Załóż najbardziej świąteczne skarpety, jakie masz')">22</button>
-        <button class="button" onclick="alert('Zrob krzyżówkę, sudoku albo wykreślankę')">23</button>
-        <button class="button" onclick="alert('Z pogodą duchu zaangażuj się najbardziej jak potrafisz w przygotowania świąteczne. Wesołych Świąt!')">24</button>
+        <h1 style = "color:rgb(255, 255, 255); margin-left: 25px;"> <i> Kalendarz adwentowy 1001 WDHek "Strumień" im. Bronisławy Zaborowskiej 2026</i></h1>
+        <h4 style = "color:rgb(226, 224, 224); margin-left: 25px;"> Wybierz dzień</h4>
+        <button id="7" class="button" style="background-image: url('c.jpg');" onclick="tekst(7)">7</button>
+        <button id= "12" class="button" style=" background-image: url('e.jpg'); "onclick="tekst(12)">12</button>
+        <button id= "8" class="button" style=" background-image: url('d.jpg'); "onclick="tekst(8)">8</button>
+        <button id= "4" class="button" style=" background-image: url('j.jpg');"onclick="tekst(4)">4</button>
+        <button id= "6" class="button" style=" background-color: darkgreen; "onclick="tekst(6)">6</button>
+        <button id= "9" class="button" style=" background-image: url('8.jpg'); "onclick="tekst(9)">9</button>  
+        <button id= "13" class="button" style=" background-image: url('h.png'); background-size: cover; background-repeat: no-repeat; "onclick="tekst(13)">13</button>
+        <button id= "10" class="button" style=" background-image: url('f.jpg'); "onclick="tekst(10)">10</button>
+        <button id= "16" class="button" style=" background-image: url('k.jpg'); "onclick="tekst(16)">16</button>
+        <button id= "11" class="button" style=" background-color: darkred; "onclick="tekst(11)">11</button>
+        <button id= "14" class="button" style=" background-image: url('i.png'); "onclick="tekst(14)">14</button>
+        <button id= "21" class="button" style=" background-image: url('m.jpg'); "onclick="tekst(21)">21</button>
+        <button id= "2" class="button" style=" background-image: url('1.png'); " onclick= "tekst(2)">2</button>
+        <button id= "23" class="button" style=" background-image: url('r.jpg'); "onclick="tekst(23)">23</button>
+        <button id= "5" class="button" style=" background-image: url('a.jpg'); "onclick="tekst(5)">5</button>
+        <button id= "24" class="button" style=" background-image: url('24.jpg'); "onclick="tekst(24)">24</button>
+        <button id= "15" class="button" style=" background-image: url('11.jpg'); "onclick="tekst(15)">15</button>
+        <button id= "17" class="button" style=" background-image: url('l.jpg'); "onclick="tekst(17)">17</button>
+        <button id= "18" class="button" style=" background-image: url('p.jpg'); "onclick="tekst(18)">18</button>
+        <button id= "22" class="button" style=" background-image: url('q.jpg'); "onclick="tekst(22)">22</button>
+        <button id= "19" class="button" style=" background-image: url('g.jpg'); "onclick="tekst(19)">19</button>
+        <button id= "3" class="button" style=" background-image: url('4a.jpg'); "onclick="tekst(3)">3</button>
+        <button id= "20" class="button" style=" background-image: url('o2.jpg'); "onclick="tekst(20)">20</button>
+        <button id= "1" class="button" style=" background-image: url('9.jpg'); " onclick="tekst(1)">1</button>
+       
+    
+        <button onclick = "window.location.href='https://evangeli.net/ewangelia'"> <u>Ewangelia na dziś </u></button>
         <style>
+            h1{
+                font-size: 45px;
+                text-shadow: 3px 3px black;
+            }
+            h4{
+                font-size: 30px;
+                text-shadow: 2px 2px black;
+            }
             body {
-              background-image: url(wzorki.png);
-              background-repeat: no-repeat;
-              background-size: cover
+              background-image: url('drw.jpg');
+              background-size: contain;
+              
             }
             .button {
             background-color: rgb(3, 105, 156);
+
             border: none;
+            background-size: cover;
             color: rgb(255, 255, 255);
-            padding: 27px 18px;
+            padding: 70px 70px;
             text-align: center;
             text-decoration: none;
             display:flexbox;
-            font-size: 20px;
+            font-size: 70px;
+            font-family: 'Times New Roman', Times, serif;
             cursor: pointer;
-            solid {border-style: solid;}
+            margin: 10px;
+            border-radius: 10px;
+            font-weight: 2000;
+            text-shadow: 2.5px 2.5px #000000;
+
             }
         </style>
+        <script>
+        const zadania = ['Zrób zimową playlistę (jeśli nie masz serwisów streamingowych to możesz nawet na kartce papieru)','Sporządź z pamięci mapę swojej okolicy.', 'Zaplanuj pójście na łyżwy', 'Przeczytaj parę stron książki, która od zawsze stoi na półce, ale której nigdy nie czytałaś', 'Zadzwoń do dziadków!', 'Zrób wyjątkową fryzurę (sobie albo komuś)', 'Zrób gorącą czekoladę', 'Wylosuj cytat z Biblii i dowiedz się, jak brzmi w języku, którego się uczysz (albo najpierw sama spróbuj przetłumaczyć!)',
+         'Sporządź świąteczną herbatę i zapisz składniki', 'Stwórz drobną ozdobę choinkową', 'Pójdź do szkoły/gdzieś drogą, którą nigdy jeszcze nie szłaś', 'Przyczep karteczkę z motywującą wiadomością gdzieś, gdzie często będziesz ją widziała', 'Przejrzyj z kimś z rodziny wspólny album zdjęciowy', 'Wysusz pomarańcze na choinkę', 'Stwórz ilustrację do dzisiejszej Ewangelii',
+         'Zrob krzyżówkę, sudoku albo wykreślankę', 'Umyj okna, żeby wpuścić do domu więcej światła', 'Namaluj/narysuj zimowy pejzaż (nie musi być idealny)', 'Naucz się rodzinnego przepisu', 'Obejrzyj z kimś bliskim świąteczny film', 'Załóż najbardziej świąteczne skarpety, jakie masz', 'Zrób rozciąganie', 'Zagraj w planszówkę!', 'Z pogodą duchu zaangażuj się najbardziej jak potrafisz w przygotowania świąteczne. Wesołych Świąt!' ];
+        function tekst(a) {
+            let zad = zadania[a-1];
+            document.getElementById(a).innerHTML = zad;
+            document.getElementById(a).style.fontSize = "25px";
+            document.getElementById(a).style.color = "black";
+            document.getElementById(a).style.textShadow = "0px 0px";
+            document.getElementById(a).style.padding = "90px 90px";
+            document.getElementById(a).style.backgroundImage  = "url('paper.jpg')";
+          }
+        </script>
+        
     </body>
     
 </html>
